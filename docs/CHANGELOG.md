@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.14] - 2026-12-31
+
+### Fixed
+
+- VLANs: a VLAN whose `vlan_voice_vlan` or `vlan_ip_igmp_snooping` custom
+  field was unset (null) failed to create with `argument 'voice' is of type
+  str ... The value '' is not a valid boolean`. `default(false)` only
+  replaces undefined values, not null, so the null rendered as an empty
+  string. The tasks now use `default(false, true) | bool` (issue #120).
+
 ## [0.18.13] - 2026-11-23
 
 ### Fixed
