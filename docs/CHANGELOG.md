@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.14] - 2026-12-31
+
 ### Fixed
 
 - VLANs: a VLAN whose `vlan_voice_vlan` or `vlan_ip_igmp_snooping` custom
